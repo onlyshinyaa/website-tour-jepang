@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japan Travel - Tour Jepang Premium</title>
+    <meta name="description"
+        content="Rasakan keindahan Jepang bersama Japan Travel. Dapatkan paket tour Jepang premium mencakup destinasi wisata terbaik, kuliner autentik, dan pengalaman tak terlupakan.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css?v=1.0.1">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⛩️</text></svg>">
+</head>
+
+
+<body>
+
+    <!-- Sakura Canvas Overlay -->
+    <canvas id="sakura-canvas"></canvas>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-torii-gate"></i></span>
+                <span class="logo-text">Japan<span>Travel</span></span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home" class="active">Beranda</a>
+                <a href="#destinasi">Wisata</a>
+                <a href="#spot-foto">Spot Foto</a>
+                <a href="#kuliner">Kuliner</a>
+                <a href="#paket">Paket Tour</a>
+                <a href="#kontak">Hubungi Kami</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="#kontak" class="btn btn-primary btn-sm">Pesan Sekarang</a>
+            </div>
+            <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <button class="close-drawer" id="close-drawer"><i class="fa-solid fa-xmark"></i></button>
+        <div class="drawer-links">
+            <a href="#home" class="drawer-link">Beranda</a>
+            <a href="#destinasi" class="drawer-link">Wisata</a>
+            <a href="#spot-foto" class="drawer-link">Spot Foto</a>
+            <a href="#kuliner" class="drawer-link">Kuliner</a>
+            <a href="#paket" class="drawer-link">Paket Tour</a>
+            <a href="#kontak" class="drawer-link">Hubungi Kami</a>
+            <a href="#kontak" class="btn btn-primary btn-block drawer-btn">Pesan Sekarang</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge"><i class="fa-solid fa-sparkles"></i> Petualangan Menanti Anda</span>
+                <h1>Jelajahi Keindahan <span class="text-gradient">Negeri Sakura</span></h1>
+                <p>Nikmati perpaduan harmonis antara tradisi kuno yang megah dan modernitas futuristik Jepang. Japan
+                    Travel menghadirkan pengalaman tour eksklusif dengan pelayanan kelas satu.</p>
+                <div class="hero-actions">
+                    <a href="#destinasi" class="btn btn-primary btn-lg">Lihat Destinasi</a>
+                    <a href="#paket" class="btn btn-outline btn-lg">Pilihan Paket</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <h3>15K+</h3>
+                    <p>Happy Travelers</p>
+                </div>
+                <div class="stat-card">
+                    <h3>99%</h3>
+                    <p>Puas & Bahagia</p>
+                </div>
+                <div class="stat-card">
+                    <h3>50+</h3>
+                    <p>Spot Destinasi</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-down">
+            <a href="#destinasi" aria-label="Scroll Down">
+                <span class="mouse-icon">
+                    <span class="wheel"></span>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Tourist Destinations (Tempat Wisata) -->
+    <section id="destinasi" class="section destinasi-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Keajaiban Jepang</span>
+                <h2>Destinasi Wisata Ikonik</h2>
+                <div class="header-line"></div>
+                <p class="section-desc">Dari gemerlap lampu neon Tokyo hingga ketenangan kuil-kuil bersejarah di Kyoto,
+                    temukan keindahan tiada tara di setiap sudut Jepang.</p>
+            </div>
+
+            <div class="grid grid-3">
+                <!-- Card 1: Kyoto -->
+                <div class="card dest-card">
+                    <div class="card-img-container">
+                        <img src="assets/images/dest-kyoto.png" alt="Kyoto Arashiyama Bamboo Grove">
+                        <div class="card-tag">Kultural</div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Kyoto Historical Heritage</h3>
+                        <p class="card-meta"><i class="fa-solid fa-location-dot"></i> Kyoto, Jepang</p>
+                        <p class="card-text">Rasakan suasana Jepang kuno melalui hutan bambu Arashiyama yang magis dan
+                            kuil-kuil bersejarah ribuan tahun.</p>
+                        <button class="btn btn-link btn-detail" data-dest="kyoto">Selengkapnya <i
+                                class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Tokyo -->
+                <div class="card dest-card">
+                    <div class="card-img-container">
+                        <img src="assets/images/dest-tokyo.png" alt="Tokyo Shibuya Crossing">
+                        <div class="card-tag">Futuristik</div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Tokyo Modern Metropolis</h3>
+                        <p class="card-meta"><i class="fa-solid fa-location-dot"></i> Tokyo, Jepang</p>
+                        <p class="card-text">Pusat gaya hidup modern dunia. Jelajahi Shibuya Crossing, kuil Sensoji di
+                            Asakusa, dan surga belanja Ginza.</p>
+                        <button class="btn btn-link btn-detail" data-dest="tokyo">Selengkapnya <i
+                                class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Osaka -->
+                <div class="card dest-card">
+                    <div class="card-img-container">
+                        <img src="assets/images/dest-osaka.png" alt="Osaka Castle">
+                        <div class="card-tag">Sejarah & Kuliner</div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Osaka Castle & Dotonbori</h3>
+                        <p class="card-meta"><i class="fa-solid fa-location-dot"></i> Osaka, Jepang</p>
+                        <p class="card-text">Saksikan kemegahan Istana Osaka yang legendaris dan nikmati gemerlap
+                            kuliner malam di sepanjang Dotonbori.</p>
+                        <button class="btn btn-link btn-detail" data-dest="osaka">Selengkapnya <i
+                                class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spot Foto Ikonik Section -->
+    <section id="spot-foto" class="section spot-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Visual Indah</span>
+                <h2>Spot Foto Paling Ikonik</h2>
+                <div class="header-line"></div>
+                <p class="section-desc">Abadikan momen terbaik perjalanan Anda di lokasi-lokasi tercantik di Jepang yang sangat instagramable dan memanjakan mata.</p>
+            </div>
+
+            <div class="grid grid-4">
+                <!-- Spot 1: Chureito Pagoda -->
+                <div class="spot-card">
+                    <div class="spot-img-container">
+                        <img src="assets/images/spot-fuji.png" alt="Chureito Pagoda & Mt Fuji">
+                        <div class="spot-overlay">
+                            <div class="spot-info">
+                                <span class="spot-location"><i class="fa-solid fa-location-dot"></i> Yamanashi</span>
+                                <h3>Chureito Pagoda & Mt. Fuji</h3>
+                                <div class="spot-tip">
+                                    <i class="fa-solid fa-camera"></i>
+                                    <span><strong>Tip:</strong> Pagi hari saat matahari terbit untuk cahaya terbaik & langit bersih.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spot 2: Fushimi Inari -->
+                <div class="spot-card">
+                    <div class="spot-img-container">
+                        <img src="assets/images/spot-inari.png" alt="Fushimi Inari Torii Gates">
+                        <div class="spot-overlay">
+                            <div class="spot-info">
+                                <span class="spot-location"><i class="fa-solid fa-location-dot"></i> Kyoto</span>
+                                <h3>Fushimi Inari Torii Gates</h3>
+                                <div class="spot-tip">
+                                    <i class="fa-solid fa-camera"></i>
+                                    <span><strong>Tip:</strong> Berjalan lebih jauh ke atas bukit untuk menghindari keramaian turis.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spot 3: Shibuya Crossing -->
+                <div class="spot-card">
+                    <div class="spot-img-container">
+                        <img src="assets/images/spot-shibuya.png" alt="Shibuya Crossing">
+                        <div class="spot-overlay">
+                            <div class="spot-info">
+                                <span class="spot-location"><i class="fa-solid fa-location-dot"></i> Tokyo</span>
+                                <h3>Shibuya Crossing</h3>
+                                <div class="spot-tip">
+                                    <i class="fa-solid fa-camera"></i>
+                                    <span><strong>Tip:</strong> Ambil foto dari jembatan stasiun atau kafe lantai atas untuk angle wide.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spot 4: Shinjuku -->
+                <div class="spot-card">
+                    <div class="spot-img-container">
+                        <img src="assets/images/spot-shinjuku.png" alt="Kawasan Gemerlap Shinjuku">
+                        <div class="spot-overlay">
+                            <div class="spot-info">
+                                <span class="spot-location"><i class="fa-solid fa-location-dot"></i> Tokyo</span>
+                                <h3>Kawasan Gemerlap Shinjuku</h3>
+                                <div class="spot-tip">
+                                    <i class="fa-solid fa-camera"></i>
+                                    <span><strong>Tip:</strong> Kunjungi saat malam hari untuk mengabadikan lampu neon ikonik dan suasana kota yang hidup.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Japanese Culinary Section (Kuliner Jepang) -->
+    <section id="kuliner" class="section kuliner-section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Cita Rasa Autentik</span>
+                <h2>Kuliner Khas Jepang</h2>
+                <div class="header-line"></div>
+                <p class="section-desc">Setiap suapan adalah perjalanan budaya. Nikmati hidangan legendaris Jepang yang
+                    diolah dengan presisi tinggi oleh para master chef.</p>
+            </div>
+
+            <div class="grid grid-3">
+                <!-- Food 1: Sushi -->
+                <div class="food-card">
+                    <div class="food-img">
+                        <img src="assets/images/cul-sushi.png" alt="Sushi Jepang">
+                        <div class="food-overlay">
+                            <span class="food-icon"><i class="fa-solid fa-shrimp"></i></span>
+                        </div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Premium Nigiri & Maki Sushi</h3>
+                        <div class="food-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(5.0 / 5)</span>
+                        </div>
+                        <p>Kombinasi nasi cuka khas Jepang dengan irisan ikan segar premium (Tuna Otoro, Salmon, dan
+                            Ebi) yang meleleh di mulut.</p>
+                    </div>
+                </div>
+
+                <!-- Food 2: Ramen -->
+                <div class="food-card">
+                    <div class="food-img">
+                        <img src="assets/images/cul-ramen.png" alt="Ramen Jepang">
+                        <div class="food-overlay">
+                            <span class="food-icon"><i class="fa-solid fa-bowl-food"></i></span>
+                        </div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Steaming Tonkotsu Ramen</h3>
+                        <div class="food-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.9 / 5)</span>
+                        </div>
+                        <p>Mie kenyal disajikan dalam kuah kaldu tulang gurih kental yang direbus selama 16 jam, lengkap
+                            dengan chashu lembut dan telur ajitama.</p>
+                    </div>
+                </div>
+
+                <!-- Food 3: Matcha Dessert -->
+                <div class="food-card">
+                    <div class="food-img">
+                        <img src="assets/images/cul-matcha.png" alt="Matcha Dessert Jepang">
+                        <div class="food-overlay">
+                            <span class="food-icon"><i class="fa-solid fa-ice-cream"></i></span>
+                        </div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Uji Matcha Parfait</h3>
+                        <div class="food-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(4.8 / 5)</span>
+                        </div>
+                        <p>Dessert manis elegan dengan es krim Uji Matcha premium, berpadu mochi shiratama kenyal, pasta
+                            kacang merah, dan krim lembut.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Packages (Pilihan Paket Tour) -->
+    <section id="paket" class="section paket-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Perjalanan Terbaik</span>
+                <h2>Pilihan Paket Wisata</h2>
+                <div class="header-line"></div>
+                <p class="section-desc">Pilih paket perjalanan yang sesuai dengan gaya petualangan Anda. Semua paket
+                    sudah termasuk akomodasi, transportasi, dan guide berbahasa Indonesia.</p>
+            </div>
+
+            <div class="grid grid-3">
+                <!-- Paket 1 -->
+                <div class="pricing-card">
+                    <div class="pricing-badge">Populer</div>
+                    <div class="pricing-header">
+                        <h3>Golden Route Japan</h3>
+                        <div class="price"><span>Rp</span> 24.5 jt <span>/ pax</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fa-solid fa-check text-success"></i> 7 Hari 6 Malam</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Hotel Bintang 4</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Tokyo, Mount Fuji, Kyoto, Osaka</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Tiket Shinkansen Bullet Train</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Tiket Masuk Semua Kuil & Spot</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Kuliner Sushi & Ramen Terkenal</li>
+                        </ul>
+                        <a href="#kontak" class="btn btn-outline btn-block select-pkg-btn"
+                            data-package="Golden Route Japan (Rp 24.5 jt)">Pilih Paket</a>
+                    </div>
+                </div>
+
+                <!-- Paket 2 -->
+                <div class="pricing-card premium">
+                    <div class="pricing-badge">Eksklusif</div>
+                    <div class="pricing-header">
+                        <h3>Hokkaido & Fuji Winter</h3>
+                        <div class="price"><span>Rp</span> 32.0 jt <span>/ pax</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fa-solid fa-check text-success"></i> 8 Hari 7 Malam</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Hotel Bintang 5 & Ryokan</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Sapporo, Otaru, Tokyo, Mt. Fuji</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Pengalaman Onsen Air Panas Alami</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Tiket Wahana Salju & Kereta Gantung</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Jamuan Makan Malam Kaiseki Mewah</li>
+                        </ul>
+                        <a href="#kontak" class="btn btn-primary btn-block select-pkg-btn"
+                            data-package="Hokkaido & Fuji Winter (Rp 32.0 jt)">Pilih Paket</a>
+                    </div>
+                </div>
+
+                <!-- Paket 3 -->
+                <div class="pricing-card">
+                    <div class="pricing-badge">Kultural</div>
+                    <div class="pricing-header">
+                        <h3>Kyoto & Nara Culture</h3>
+                        <div class="price"><span>Rp</span> 19.8 jt <span>/ pax</span></div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fa-solid fa-check text-success"></i> 6 Hari 5 Malam</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Hotel Butik Tradisional</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Kyoto, Nara, Osaka</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Sewa Kimono & Sesi Foto Profesional</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Kelas Pembuatan Matcha Tradisional</li>
+                            <li><i class="fa-solid fa-check text-success"></i> Tiket Taman Rusa Nara & Kuil Todaiji</li>
+                        </ul>
+                        <a href="#kontak" class="btn btn-outline btn-block select-pkg-btn"
+                            data-package="Kyoto & Nara Culture (Rp 19.8 jt)">Pilih Paket</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking / Contact Form -->
+    <section id="kontak" class="section kontak-section bg-dark text-white">
+        <div class="container">
+            <div class="grid grid-2 align-center">
+                <div class="kontak-info">
+                    <span class="badge badge-accent"><i class="fa-solid fa-envelope"></i> Hubungi Kami</span>
+                    <h2>Siap Mewujudkan Impian Anda?</h2>
+                    <p>Isi formulir di samping untuk merencanakan perjalanan impian Anda ke Jepang. Konsultan travel
+                        kami akan menghubungi Anda dalam waktu 24 jam untuk mendiskusikan detail perjalanan Anda.</p>
+
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4>Telepon / WhatsApp</h4>
+                                <p>+62 856-6457-8760</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Resmi</h4>
+                                <p>info@japantravel.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <div>
+                                <h4>Kantor Pusat</h4>
+                                <p>Sudirman Central Business District (SCBD), Tower Sakura Lt. 24, Jakarta</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kontak-form-container">
+                    <form id="booking-form" class="booking-form">
+                        <h3>Formulir Konsultasi Tour</h3>
+                        <p class="form-sub">Gratis konsultasi rancangan rute & estimasi biaya</p>
+
+                        <div class="form-group">
+                            <label for="nama">Nama Lengkap</label>
+                            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+                        </div>
+                        <div class="grid grid-2 gap-sm">
+                            <div class="form-group">
+                                <label for="email">Alamat Email</label>
+                                <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="wa">Nomor WhatsApp</label>
+                                <input type="tel" id="wa" name="wa" placeholder="0812xxxxxxx" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="paket-select">Pilih Paket Wisata</label>
+                            <select id="paket-select" name="paket" required>
+                                <option value="" disabled selected>-- Pilih paket --</option>
+                                <option value="Golden Route Japan (Rp 24.5 jt)">Golden Route Japan (Rp 24.5 jt)</option>
+                                <option value="Hokkaido & Fuji Winter (Rp 32.0 jt)">Hokkaido & Fuji Winter (Rp 32.0 jt)
+                                </option>
+                                <option value="Kyoto & Nara Culture (Rp 19.8 jt)">Kyoto & Nara Culture (Rp 19.8 jt)
+                                </option>
+                                <option value="Custom Tour (Rencana Sendiri)">Custom Tour (Rencana Sendiri)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="pesan">Catatan Tambahan (Tanggal rencana berangkat / jumlah peserta)</label>
+                            <textarea id="pesan" name="pesan" rows="3"
+                                placeholder="Contoh: Rencana berangkat Oktober 2026, 4 orang dewasa..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Kirim Permintaan Konsultasi</button>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="form-success" class="form-success-alert">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <h4>Permintaan Berhasil Dikirim!</h4>
+                        <p>Terima kasih. Kami akan menghubungi Anda segera melalui WhatsApp atau Email.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reusable Info Modal for Destinations -->
+    <div class="modal" id="info-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-grid">
+                <div class="modal-img">
+                    <img id="modal-image" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <span class="modal-tag" id="modal-tag">Kategori</span>
+                    <h2 id="modal-title">Nama Destinasi</h2>
+                    <p class="modal-loc" id="modal-loc"><i class="fa-solid fa-location-dot"></i> Lokasi</p>
+                    <div class="modal-desc" id="modal-desc">
+                        Deskripsi lengkap.
+                    </div>
+                    <div class="modal-highlights">
+                        <h4>Fasilitas & Sorotan Paket Wisata ini:</h4>
+                        <ul id="modal-highlights-list">
+                            <!-- Populated by JS -->
+                        </ul>
+                    </div>
+                    <a href="#kontak" class="btn btn-primary modal-cta-btn">Hubungi Kami tentang Destinasi ini</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-torii-gate"></i></span>
+                    <span class="logo-text">Japan<span>Travel</span></span>
+                </a>
+                <p>Japan Travel berkomitmen menghadirkan perjalanan premium dan tak terlupakan ke Jepang. Kepercayaan
+                    dan kepuasan pelanggan adalah prioritas utama kami.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#destinasi">Wisata Jepang</a></li>
+                    <li><a href="#kuliner">Kuliner Jepang</a></li>
+                    <li><a href="#paket">Paket Tour</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Layanan Wisata</h4>
+                <ul>
+                    <li><a href="#paket">Golden Route</a></li>
+                    <li><a href="#paket">Hokkaido Winter</a></li>
+                    <li><a href="#paket">Kyoto Historical</a></li>
+                    <li><a href="#kontak">Private Custom Tour</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Dapatkan Penawaran Spesial</h4>
+                <p>Langganan newsletter kami untuk promo diskon tiket dan info paket wisata Jepang terbaru.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Alamat email Anda" aria-label="Email untuk newsletter">
+                    <button type="submit" aria-label="Langganan"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Japan Travel. Hak Cipta Dilindungi Undang-Undang.</p>
+                <p>Didesain dengan <i class="fa-solid fa-heart text-accent"></i> untuk Pecinta Jepang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js?v=1.0.1"></script>
+</body>
+
+</html>
